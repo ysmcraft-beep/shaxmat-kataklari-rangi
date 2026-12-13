@@ -1,0 +1,38 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="04_shaxmat_rangi"/>
+        <attribute name="authors" value=""/>
+        <attribute name="about" value="Shaxmat kataklari rangini tekshirish"/>
+        <attribute name="saved" value="2026-12-13 23:10:00 "/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="x1, y1, x2, y2" type="Integer" array="False" size=""/>
+            <output expression="&quot;Birinchi katak ustunini kiriting (1-8):&quot;" newline="True"/>
+            <input variable="x1"/>
+            <output expression="&quot;Birinchi katak qatorini kiriting (1-8):&quot;" newline="True"/>
+            <input variable="y1"/>
+            <output expression="&quot;Ikkinchi katak ustunini kiriting (1-8):&quot;" newline="True"/>
+            <input variable="x2"/>
+            <output expression="&quot;Ikkinchi katak qatorini kiriting (1-8):&quot;" newline="True"/>
+            <input variable="y2"/>
+            <if expression="x1 &lt; 1 or x1 &gt; 8 or y1 &lt; 1 or y1 &gt; 8 or x2 &lt; 1 or x2 &gt; 8 or y2 &lt; 1 or y2 &gt; 8">
+                <then>
+                    <output expression="&quot;Xato: barcha koordinatalar 1 dan 8 gacha bolishi kerak&quot;" newline="True"/>
+                </then>
+                <else>
+                    <if expression="(x1 + y1) % 2 = (x2 + y2) % 2">
+                        <then>
+                            <output expression="&quot;Kataklar bir xil rangda&quot;" newline="True"/>
+                        </then>
+                        <else>
+                            <output expression="&quot;Kataklar turli rangda&quot;" newline="True"/>
+                        </else>
+                    </if>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>
