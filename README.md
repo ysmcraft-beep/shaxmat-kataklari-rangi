@@ -1,9 +1,5 @@
 # Shaxmat kataklari rangini tekshirish
 
-Ikki shaxmat koordinatasidagi kataklar bir xil rangdaligini tekshiradi.
+Shaxmat taxtasida berilgan ikki katak bir xil rangda ekanini aniqlaydi.
 
-## Ishga tushirish
-
-``powershell
-py .\04_shaxmat_rangi.py
-``n
+Ishga tushirish: py .\04_shaxmat_rangi.py
